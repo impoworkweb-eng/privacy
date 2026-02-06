@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Tic Tac Toe Game</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            border-radius: 0 0 20px 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .logo i {
+            font-size: 3rem;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .policy-content {
+            background-color: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        h2 {
+            color: #2575fc;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+        
+        h3 {
+            color: #444;
+            margin: 15px 0 10px;
+            font-size: 1.3rem;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+        
+        .highlight {
+            background-color: #f0f7ff;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #2575fc;
+            margin: 20px 0;
+        }
+        
+        .contact-box {
+            background: linear-gradient(to right, #f8f9ff, #f0f7ff);
+            border-radius: 10px;
+            padding: 25px;
+            margin-top: 30px;
+            text-align: center;
+            border: 1px solid #e1e8ff;
+        }
+        
+        .contact-box h3 {
+            color: #2575fc;
+            margin-bottom: 15px;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #555;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #666;
+            font-size: 0.9rem;
+            border-top: 1px solid #eee;
+            margin-top: 30px;
+        }
+        
+        .game-link {
+            display: inline-block;
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .game-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(37, 117, 252, 0.3);
+        }
+        
+        .last-updated {
+            background-color: #fff8e1;
+            padding: 10px 15px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid #ffc107;
+            font-weight: 500;
+        }
+        
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #2575fc;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(37, 117, 252, 0.3);
+            opacity: 0;
+            transition: opacity 0.3s;
+            z-index: 100;
+        }
+        
+        .back-to-top.visible {
+            opacity: 1;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .policy-content {
+                padding: 25px;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-gamepad"></i>
+                <div>
+                    <h1>Tic Tac Toe</h1>
+                    <p class="subtitle">Play with friends or challenge our AI</p>
+                </div>
+            </div>
+            <p>Privacy Policy</p>
+            <a href="#" class="game-link" id="gameLink">Play Tic Tac Toe</a>
+        </div>
+    </header>
+    
+    <div class="container">
+        <div class="last-updated">
+            <i class="fas fa-calendar-alt"></i> Last updated: <span id="currentDate"></span>
+        </div>
+        
+        <div class="policy-content">
+            <div class="section">
+                <h2>Privacy Policy</h2>
+                <p>Thank you for playing our Tic Tac Toe game! This Privacy Policy explains how we handle your information when you use our game to play with friends or challenge our AI opponent. We are committed to protecting your privacy and ensuring a safe gaming experience.</p>
+                <p>This policy applies to all versions of our Tic Tac Toe game available on web browsers and mobile devices.</p>
+            </div>
+            
+            <div class="section">
+                <h2>Information We Collect</h2>
+                <p>Our Tic Tac Toe game is designed with privacy in mind. We collect minimal information to provide you with the best gaming experience:</p>
+                
+                <h3>Game Data</h3>
+                <ul>
+                    <li><strong>Game State:</strong> We store game progress locally on your device so you can resume games later.</li>
+                    <li><strong>Game Statistics:</strong> Win/loss records and game history are stored locally on your device.</li>
+                    <li><strong>AI Difficulty Preferences:</strong> Your chosen difficulty level for AI games is saved locally.</li>
+                </ul>
+                
+                <h3>Multiplayer Data</h3>
+                <ul>
+                    <li><strong>Game Room Information:</strong> When playing with friends, we temporarily store game room data (player moves, game state) on our servers only for the duration of the game session.</li>
+                    <li><strong>Player Nicknames:</strong> Optional nicknames used in multiplayer games are stored only during active game sessions.</li>
+                </ul>
+                
+                <div class="highlight">
+                    <p><i class="fas fa-info-circle"></i> <strong>Important:</strong> We do not collect personally identifiable information such as your name, email address, or phone number unless you voluntarily provide it for optional features (like saving your game statistics across devices).</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>How We Use Your Information</h2>
+                <p>Any information we collect is used solely to provide and improve your gaming experience:</p>
+                <ul>
+                    <li>To enable multiplayer functionality between you and your friends</li>
+                    <li>To maintain game state during your session</li>
+                    <li>To improve our AI opponent based on aggregated, anonymous gameplay data</li>
+                    <li>To troubleshoot technical issues and improve game performance</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Data Storage and Security</h2>
+                <p>We take reasonable measures to protect any information we collect:</p>
+                <ul>
+                    <li><strong>Local Storage:</strong> Most game data (statistics, preferences) is stored locally on your device using browser storage technologies.</li>
+                    <li><strong>Temporary Server Storage:</strong> Multiplayer game data is stored temporarily on our servers and deleted when games end.</li>
+                    <li><strong>Encryption:</strong> All data transmitted between your device and our servers is encrypted using SSL/TLS technology.</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Third-Party Services</h2>
+                <p>Our Tic Tac Toe game uses the following third-party services:</p>
+                <ul>
+                    <li><strong>Game Hosting:</strong> Our game may be hosted on third-party platforms (like app stores or web hosts) that have their own privacy policies.</li>
+                    <li><strong>Analytics:</strong> We may use anonymous analytics to understand how players interact with our game, which helps us improve gameplay and fix bugs.</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Children's Privacy</h2>
+                <p>Our Tic Tac Toe game is suitable for all ages. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us with personal information, please contact us immediately so we can take appropriate action.</p>
+            </div>
+            
+            <div class="section">
+                <h2>Your Rights and Choices</h2>
+                <p>You have control over your data:</p>
+                <ul>
+                    <li>You can clear all locally stored game data by clearing your browser's local storage or uninstalling the app.</li>
+                    <li>You can choose not to use optional features that require additional information.</li>
+                    <li>You can contact us at any time with questions about your data.</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Changes to This Policy</h2>
+                <p>We may update this Privacy Policy from time to time. We will notify you of any significant changes by posting the new Privacy Policy on this page and updating the "Last updated" date at the top of this policy. We encourage you to review this Privacy Policy periodically for any changes.</p>
+            </div>
+            
+            <div class="contact-box">
+                <h3>Contact Us</h3>
+                <p>If you have any questions or concerns about this Privacy Policy or our data practices, please contact us:</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>privacy@tictactoegame.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-globe"></i>
+                        <span>www.tictactoegame.com/contact</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="currentYear"></span> Tic Tac Toe Game. All rights reserved.</p>
+            <p>This Privacy Policy applies to the Tic Tac Toe game and all related services.</p>
+        </div>
+    </footer>
+    
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script>
+        // Set current date and year
+        document.getElementById('currentDate').textContent = new Date().toLocaleDateString('en-US', { 
+            year: 'numeric', 
+            month: 'long', 
+            day: 'numeric' 
+        });
+        
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        
+        // Back to top button functionality
+        const backToTopBtn = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopBtn.classList.add('visible');
+            } else {
+                backToTopBtn.classList.remove('visible');
+            }
+        });
+        
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        
+        // Game link functionality
+        document.getElementById('gameLink').addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('This would typically redirect to your Tic Tac Toe game. Update the href attribute with your actual game URL.');
+            // In practice, you would change the href to your game URL
+            // window.location.href = "https://your-game-url.com";
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 20,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
